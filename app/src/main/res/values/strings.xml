@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PAT A PET</string>
+    <string name="app_title">나만의 펫 키우기</string>
+
+    <string name="stat_fullness">포만감</string>
+    <string name="stat_cleanliness">청결도</string>
+    <string name="stat_happiness">행복도</string>
+    <string name="stat_fatigue">피로도</string>
+
+    <string name="menu_shop">상점</string>
+    <string name="menu_collection">도감</string>
+    <string name="menu_play">놀아주기</string>
+    <string name="menu_bath">목욕하기</string>
+    <string name="menu_minigame">미니게임</string>
+
+    <string name="select_title">함께할 펫을 골라주세요</string>
+    <string name="select_name_hint">펫 이름</string>
+    <string name="select_start">키우기 시작!</string>
+
+    <string name="shop_title">상점</string>
+    <string name="shop_tab_consumable">소모품</string>
+    <string name="shop_tab_furniture">가구</string>
+
+    <string name="collection_title">도감</string>
+    <string name="rps_title">가위바위보</string>
+    <string name="memory_title">메모리 게임</string>
+    <string name="back">뒤로</string>
+</resources>

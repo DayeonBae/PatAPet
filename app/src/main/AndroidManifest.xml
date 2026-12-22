@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".PatApp"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_app"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_app"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PatAPet">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.SelectPetActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ui.ShopActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ui.CollectionActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ui.RpsActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ui.MemoryActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ui.BathActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ui.YardActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ui.TutorialActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ui.MinigameActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ui.CatchActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ui.SimonActivity" android:screenOrientation="portrait" />
+    </application>
+</manifest>
